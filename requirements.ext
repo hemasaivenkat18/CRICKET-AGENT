@@ -1,0 +1,8 @@
+numpy
+pandas
+langchain
+langgraph
+mcp
+langchain_groq
+python-dotenv
+streamlit
